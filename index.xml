@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Repo Relay Documentation</title>
+      <link>https://www.blamechris.com/repo-relay-docs</link>
+      <description>Last 10 notes on Repo Relay Documentation</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Architecture</title>
+    <link>https://www.blamechris.com/repo-relay-docs/concepts/architecture</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/concepts/architecture</guid>
+    <description><![CDATA[ Repo Relay is a short-lived process. A GitHub workflow run invokes it, it processes exactly one event, updates Discord, persists state, and exits. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item><item>
+    <title>Event and Notification Model</title>
+    <link>https://www.blamechris.com/repo-relay-docs/concepts/event-model</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/concepts/event-model</guid>
+    <description><![CDATA[ Repo Relay maps GitHub workflow events to Discord notifications. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item><item>
+    <title>Developer Guide</title>
+    <link>https://www.blamechris.com/repo-relay-docs/developer-guide</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/developer-guide</guid>
+    <description><![CDATA[ This page covers the source layout, build commands, and how to extend Repo Relay. The authoritative source is the repo-relay repository. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item><item>
+    <title>Runners and State Persistence</title>
+    <link>https://www.blamechris.com/repo-relay-docs/guides/runners</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/guides/runners</guid>
+    <description><![CDATA[ Repo Relay keeps PR-to-message mappings in a SQLite database so embeds keep updating across workflow runs. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item><item>
+    <title>Troubleshooting</title>
+    <link>https://www.blamechris.com/repo-relay-docs/guides/troubleshooting</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/guides/troubleshooting</guid>
+    <description><![CDATA[ Common issues seen when integrating Repo Relay, with the fix for each. The canonical list lives in the repo-relay README. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item><item>
+    <title>Repo Relay Documentation</title>
+    <link>https://www.blamechris.com/repo-relay-docs/</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/</guid>
+    <description><![CDATA[ Repo Relay is a GitHub-to-Discord integration bot that turns repository activity into clean, threaded Discord notifications. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item><item>
+    <title>Configuration</title>
+    <link>https://www.blamechris.com/repo-relay-docs/setup/configuration</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/setup/configuration</guid>
+    <description><![CDATA[ Repo Relay is configured through GitHub Action inputs (in the workflow) or, for the manual workflow path, environment variables. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item><item>
+    <title>Getting Started</title>
+    <link>https://www.blamechris.com/repo-relay-docs/setup/getting-started</link>
+    <guid>https://www.blamechris.com/repo-relay-docs/setup/getting-started</guid>
+    <description><![CDATA[ Repo Relay runs as a GitHub Action. The fastest path is the interactive init wizard; a manual path is also documented for full control. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:42:30 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
